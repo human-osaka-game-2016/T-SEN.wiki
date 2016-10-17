@@ -3,7 +3,7 @@
 * 作業内容に応じたlabelを貼る
 * 担当者が決まっているものはその人をassignする
 * どのmilestoneに向けての作業なのかを設定する
-* 対応するPull requestがある場合は本文にリンクを付ける
+* ~~対応するPull requestがある場合は本文にリンクを付ける~~←Pull Request側でisuueへのリンクを書いていればissueにも反映されるようなので不要かも
 
 ## Pull requestsの書き方
 * issuesのリンクを付ける
